@@ -16,74 +16,93 @@ const bootMessages = [
 ];
 
 const layerData = {
-    "01_Hardware": {
-        title: "01 Hardware Layer: Nöro-Psikoloji",
+    "01_Biyopsikoloji": {
+        title: "01 Hardware Layer: Biyopsikoloji",
         subTopics: [
-            { id: "Neuro_Transmitters", title: "Neuro-Transmitters", file: "01_Hardware/Neuro_Transmitters.md" },
-            { id: "Brain_Regions", title: "Brain Regions", file: "01_Hardware/Brain_Regions.md" },
-            { id: "Bio_Feedback", title: "Bio-Feedback", file: "01_Hardware/Bio_Feedback.md" }
+            { id: "Neuro_Transmitters", title: "Nörotransmitterler", file: "01_Biyopsikoloji/Neuro_Transmitters.md" },
+            { id: "Hormonal_Signals", title: "Hormonal Sinyaller", file: "01_Biyopsikoloji/Hormonal_Signals.md" },
+            { id: "Brain_Regions", title: "Beyin Bölgeleri", file: "01_Biyopsikoloji/Brain_Regions.md" },
+            { id: "Bio_Feedback", title: "Biyo-GeriBildirim", file: "01_Biyopsikoloji/Bio_Feedback.md" }
         ],
         content: `
             <div class="spec-card">
-                <h2>Sistem Fiziksel Katmanı</h2>
-                <p>İşlemci (Beyin) ve veri yolu (Sinir Sistemi) analizi. Alt sistemleri seçerek detaylı teknik şartnameye ulaşın.</p>
+                <h2>Biyolojik Altyapı Analizi</h2>
+                <p>Donanım (Beyin) ve veri yolu (Sinir Sistemi) teknik spesifikasyonları.</p>
                 <div class="stat-grid">
-                    <div class="stat-item"><span class="label">Voltage:</span> 70mV</div>
-                    <div class="stat-item"><span class="label">Sync:</span> 40Hz</div>
+                    <div class="stat-item"><span class="label">Potansiyel:</span> -70mV</div>
+                    <div class="stat-item"><span class="label">Senkronizasyon:</span> Gamma (40Hz)</div>
                 </div>
             </div>
         `
     },
-    "02_Processing": {
-        title: "02 Core Engine: Bilişsel Psikoloji",
+    "02_Bilisel_Psikoloji": {
+        title: "02 Processing Layer: Bilişsel Psikoloji",
         subTopics: [
-            { id: "Attention_Filters", title: "Attention Filters", file: "02_Processing/Attention_Filters.md" },
-            { id: "Memory_Management", title: "Memory Management", file: "02_Processing/Memory_Management.md" },
-            { id: "Decision_Algorithms", title: "Decision Algorithms", file: "02_Processing/Decision_Algorithms.md" }
+            { id: "Attention_Filters", title: "Dikkat Filtreleri", file: "02_Bilisel_Psikoloji/Attention_Filters.md" },
+            { id: "Memory_Management", title: "Bellek Yönetimi", file: "02_Bilisel_Psikoloji/Memory_Management.md" },
+            { id: "Decision_Algorithms", title: "Karar Algoritmaları", file: "02_Bilisel_Psikoloji/Decision_Algorithms.md" }
         ],
         content: `
             <div class="spec-card">
-                <h2>Bilgi İşleme Algoritmaları</h2>
-                <p>Veri nasıl içeri alınır ve nasıl saklanır?</p>
+                <h2>Veri İşleme Protokolleri</h2>
+                <p>Girdi analizi, kodlama ve depolama algoritmaları.</p>
             </div>
         `
     },
-    "03_Versions": {
-        title: "03 Lifecycle Management: Gelişim Psikolojisi",
+    "03_Gelisim_Psikolojisi": {
+        title: "03 Lifecycle Layer: Gelişim Psikolojisi",
         subTopics: [
-            { id: "Initialization", title: "Initialization", file: "03_Versions/Initialization.md" },
-            { id: "Update_Cycles", title: "Update Cycles", file: "03_Versions/Update_Cycles.md" },
-            { id: "Legacy_Code", title: "Legacy Code", file: "03_Versions/Legacy_Code.md" }
+            { id: "Initialization", title: "Sistem Başlatma", file: "03_Gelisim_Psikolojisi/Initialization.md" },
+            { id: "Initialization_Stages", title: "Gelişim Evreleri", file: "03_Gelisim_Psikolojisi/Initialization_Stages.md" },
+            { id: "Update_Cycles", title: "Kritik Güncellemeler", file: "03_Gelisim_Psikolojisi/Update_Cycles.md" },
+            { id: "Legacy_Code", title: "Eski Kod Yapıları", file: "03_Gelisim_Psikolojisi/Legacy_Code.md" }
         ],
         content: `
             <div class="spec-card">
-                <h2>Sistemin Zaman İçindeki Versiyon Güncellemeleri</h2>
+                <h2>Versiyon Kontrol ve Gelişim</h2>
+                <p>Sistemin yaşam döngüsü boyunca geçirdiği yapısal dönüşümler.</p>
             </div>
         `
     },
-    "04_Networking": {
-        title: "04 Network Protocols: Sosyal Psikoloji",
+    "04_Sosyal_Psikoloji": {
+        title: "04 Networking Layer: Sosyal Psikoloji",
         subTopics: [
-            { id: "P2P_Interaction", title: "P2P Interaction", file: "04_Networking/P2P_Interaction.md" },
-            { id: "Social_Engineering", title: "Social Engineering", file: "04_Networking/Social_Engineering.md" },
-            { id: "Group_Dynamics", title: "Group Dynamics", file: "04_Networking/Group_Dynamics.md" }
+            { id: "P2P_Interaction", title: "P2P Etkileşim", file: "04_Sosyal_Psikoloji/P2P_Interaction.md" },
+            { id: "Social_Engineering", title: "Sosyal Mühendislik", file: "04_Sosyal_Psikoloji/Social_Engineering.md" },
+            { id: "Group_Dynamics", title: "Grup Dinamikleri", file: "04_Sosyal_Psikoloji/Group_Dynamics.md" }
         ],
         content: `
             <div class="spec-card">
-                <h2>Çoklu Sistemlerin Etkileşimi</h2>
+                <h2>Çoklu Sistem Entegrasyonu</h2>
+                <p>Sistemler arası iletişim protokolleri ve ağ topolojisi.</p>
             </div>
         `
     },
-    "05_Maintenance": {
-        title: "05 Debugging & Patching: Klinik Psikoloji",
+    "05_Klinik_Psikoloji": {
+        title: "05 Debugging Layer: Klinik Psikoloji",
         subTopics: [
-            { id: "Error_Handling", title: "Error Handling", file: "05_Maintenance/Error_Handling.md" },
-            { id: "Refactoring", title: "Refactoring", file: "05_Maintenance/Refactoring.md" },
-            { id: "Stability_Patches", title: "Stability Patches", file: "05_Maintenance/Stability_Patches.md" }
+            { id: "Error_Handling", title: "Hata Ayıklama", file: "05_Klinik_Psikoloji/Error_Handling.md" },
+            { id: "Refactoring", title: "Yeniden Yapılandırma", file: "05_Klinik_Psikoloji/Refactoring.md" },
+            { id: "Stability_Patches", title: "Stabilite Yamaları", file: "05_Klinik_Psikoloji/Stability_Patches.md" }
         ],
         content: `
             <div class="spec-card">
-                <h2>Sistem Hatalarını Giderme ve Optimizasyon</h2>
+                <h2>Sistem Onarım ve Optimizasyon</h2>
+                <p>Dis-fonksiyonel süreçlerin tespiti ve yeniden kodlanması.</p>
+            </div>
+        `
+    },
+    "06_Psikoloji_Ekolleri": {
+        title: "06 Architecture Layer: Ekoller",
+        subTopics: [
+            { id: "Comparative_Analysis", title: "Algoritmik Analiz", file: "06_Psikoloji_Ekolleri/Comparative_Analysis.md" },
+            { id: "Sigmund_Freud", title: "Sigmund Freud", file: "06_Psikoloji_Ekolleri/Sigmund_Freud.md" },
+            { id: "Carl_Jung", title: "Carl Jung", file: "06_Psikoloji_Ekolleri/Carl_Jung.md" }
+        ],
+        content: `
+            <div class="spec-card">
+                <h2>Sistem Mimarileri ve Ekoller</h2>
+                <p>Farklı analiz çerçevelerinin (Frameworks) karşılaştırmalı analizi.</p>
             </div>
         `
     }
@@ -113,7 +132,7 @@ async function runBootSequence() {
         setTimeout(() => {
             bootScreen.classList.add('hidden');
             app.classList.remove('hidden');
-            selectLayer("01_Hardware"); // Default layer
+            selectLayer("01_Biyopsikoloji"); // Default layer
         }, 1000);
     }, 500);
 }
