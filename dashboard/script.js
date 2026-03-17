@@ -115,7 +115,8 @@ const layerData = {
         subTopics: [
             { id: "Comparative_Analysis", title: "Algoritmik Analiz", file: "06_Psikoloji_Ekolleri/Comparative_Analysis.md" },
             { id: "Sigmund_Freud", title: "Sigmund Freud", file: "06_Psikoloji_Ekolleri/Sigmund_Freud.md" },
-            { id: "Carl_Jung", title: "Carl Jung", file: "06_Psikoloji_Ekolleri/Carl_Jung.md" }
+            { id: "Carl_Jung", title: "Carl Jung", file: "06_Psikoloji_Ekolleri/Carl_Jung.md" },
+            { id: "Abraham_Maslow", title: "Abraham Maslow", file: "06_Psikoloji_Ekolleri/Abraham_Maslow.md" }
         ],
         content: `
             <div class="spec-card">
@@ -163,7 +164,7 @@ function selectLayer(layerId) {
         btn.classList.toggle('active', btn.dataset.layer === layerId);
     });
 
-    currentLayerDisplay.innerText = layerId.replace('0', '').replace('_', ' ').toUpperCase();
+    currentLayerDisplay.innerText = layerId.replace('0', '').replace('_', ' ').toUpperCase().replace('EKOL', 'PROTOKOL');
     
     let subNavHtml = '';
     if (data.subTopics) {
@@ -219,7 +220,16 @@ function selectSubTopic(subTopicId) {
                 </ul>
             </div>
         `,
-        // ... adding more as needed
+        "Abraham_Maslow": `
+            <div class="spec-card">
+                <h2>Abraham Maslow (System Optimization)</h2>
+                <ul>
+                    <li><strong>Optimization:</strong> Kendini gerçekleştirme protokolü (Peak Performance).</li>
+                    <li><strong>Priority Queue:</strong> İhtiyaçlar hiyerarşisi (Sistem Gereksinimleri).</li>
+                    <li><strong>Legacy Compatibility:</strong> Alt seviye ihtiyaçlar (Power/Hardware) karşılanmadan üst seviye çalışmaz.</li>
+                </ul>
+            </div>
+        `,
     };
 
     if (subMap[subTopicId]) {

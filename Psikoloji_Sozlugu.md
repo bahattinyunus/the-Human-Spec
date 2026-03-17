@@ -17,9 +17,9 @@ Bu sözlük, psikoloji literatüründe sıkça karşılaşılan temel kavramlar�
 | **Kendini Gerçekleştirme** | Bireyin gizil güçlerini ve yeteneklerini tam kapasiteyle kullanarak ideal özüne ulaşma süreci. |
 | **Bilişsel Çelişki** | Bireyin sahip olduğu iki inancın veya davranış-inandık arasındaki uyumsuzluğun yarattığı huzursuzluk. |
 | **Arketip** | İnsanlığın ortak mirası olan, bilinçdışında saklı evrensel imge ve sembol şablonları. |
-| **Gölge (Shadow)** | Kişiliğin reddedilen karanlık tarafı; raconun ilk kuralı buraya bakmaktır. |
+| **Gölge (Shadow)** | Kişiliğin reddedilen karanlık tarafı; protokolün ilk kuralı buraya bakmaktır. |
 | **Anlam (Meaning)** | İnsanı ayakta tutan yegane güç; davası olan adamın yakıtı. |
-| **Racon (Protocol)** | Zihin bilimindeki yazısız kanunlar ve etik duruş bütünlüğü. |
+| **Protokol (Protocol)** | Zihin bilimindeki yazısız kanunlar ve etik duruş bütünlüğü. |
 
 ---
 "Doğru kavramlar, doğru anlamayı getirir." 🗝️

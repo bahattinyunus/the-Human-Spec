@@ -2,7 +2,7 @@
 
 > **"Kafesimizi biz inşa etmedik ama anahtarı bulmak bizim sorumluluğumuzdur."**
 
-Şema Terapi, Jeffrey Young tarafından geliştirilen; bilişsel-davranışçı, deneyimsel ve kişilerarası teknikleri birleştiren bütüncül bir psikoterapi modelidir. Özellikle kişilik bozuklukları ve kronikleşmiş ruhsal sorunlarda "raconu kesen" bir yaklaşımdır.
+Şema Terapi, Jeffrey Young tarafından geliştirilen; bilişsel-davranışçı, deneyimsel ve kişilerarası teknikleri birleştiren bütüncül bir psikoterapi modelidir. Özellikle kişilik bozuklukları ve kronikleşmiş ruhsal sorunlarda "fark yaratan" bir yaklaşımdır.
 
 ---
 
@@ -26,11 +26,11 @@ Belli bir anda aktif olan duygusal, bilişsel ve davranışsal durumdur. Şema "
 
 ---
 
-## 🛠️ Raconun Gereği: Terapötik Müdahale
+## 🛠️ Protokolün Gereği: Terapötik Müdahale
 
 Şema terapide mesele sadece "anlamak" değil, o köhne şemayı "yıkıp yerine yenisini inşa etmektir".
 
-1.  **Yaşantısal Teknikler:** Sandalye teknikleri ve imajinasyonla o çocukluk yarasına geri dönülür. Oraya girip, o çocuğa sahip çıkmayan racaonun dışına çıkmış olur.
+1.  **Yaşantısal Teknikler:** Sandalye teknikleri ve imajinasyonla o çocukluk yarasına geri dönülür. Oraya girip, o çocuğa sahip çıkmayan protokolün dışına çıkmış olur.
 2.  **Bilişsel Yeniden Yapılandırma:** Şemanın "kanıtlarını" mahkemeye çıkarmak.
 3.  **Sınırlı Yeniden Ebeveynlik:** Terapist, danışanın çocukluğunda alamadığı o temel ihtiyacı (güven, sevgi, sınırlar) profesyonel etik içinde "ikame eder".
 

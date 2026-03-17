@@ -36,8 +36,8 @@ Bireyin kendi içindeki çatışan yönleri (Işık ve Gölge gibi) fark edip on
 
 ---
 
-## 🌌 Baba Raconu
-"Kendi karanlığına bakmayan adam, başkasının davasına ışık tutamaz. Racon, gölgenle el sıkışmaktır. İçeride kimsen yoksa, dışarıda esamin okunmaz."
+## 🌌 Baba Aksiyomu
+"Kendi karanlığına bakmayan adam, başkasının davasına ışık tutamaz. Aksiyom, gölgenle el sıkışmaktır. İçeride kimsen yoksa, dışarıda esamin okunmaz."
 
 ---
 

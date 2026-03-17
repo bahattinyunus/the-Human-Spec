@@ -14,7 +14,7 @@ Bu günlük, `the-Human-Spec` projesinin bir "eğitim reponu" olarak evrimini ta
     - `Psikoloji_Gunlugu.md` oluşturuldu.
     - Şema Terapi modülü başlatıldı.
     - Tanıtım ve vizyon güncellendi.
-- **Psikolojik Not:** Bir sistemin (reponun) kimliği değiştiğinde, o sistemin parçaları da bu yeni kimliğe hızla uyum sağlamalıdır. "Racon" artık sadece bir duruş değil, bir öğretme metodolojisidir.
+- **Psikolojik Not:** Bir sistemin (reponun) kimliği değiştiğinde, o sistemin parçaları da bu yeni kimliğe hızla uyum sağlamalıdır. "Protokol" artık sadece bir duruş değil, bir öğretme metodolojisidir.
 
 ---
 

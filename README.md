@@ -51,11 +51,11 @@ Projemiz, dökümanlar arasında kaybolmamanız için modern bir terminal arayü
 
 ---
 
-## ⚖️ Psikoloji Raconu: Zihnin Teknik Şartnamesi
+## ⚖️ Psikoloji Protokolleri: Zihnin Teknik Şartnamesi
 
-Bu proje sadece bir dökümantasyon değil, aynı zamanda piskoloji dünyasının yazısız kanunlarını ve ağır toplarını tanıma rehberidir. Zihnin derinliklerine inmek, belli bir disiplin ve "racon" gerektirir.
+Bu proje sadece bir dökümantasyon değil, aynı zamanda piskoloji dünyasının yazısız kanunlarını ve ağır toplarını tanıma rehberidir. Zihnin derinliklerine inmek, belli bir disiplin ve "protokol" gerektirir.
 
-👉 **[Psikoloji Raconu: Zihnin Teknik Şartnamesi](Psikoloji_Raconu.md)**
+👉 **[Psikoloji Protokolleri: Zihnin Teknik Şartnamesi](Psikoloji_Protokolleri.md)**
 
 ---
 
@@ -63,13 +63,14 @@ Bu proje sadece bir dökümantasyon değil, aynı zamanda piskoloji dünyasını
 
 Psikoloji biliminin mimarları olan "Babalar", insan ruhunun derinliklerinde kendi izlerini bırakmışlardır. Divanın baş köşesinde oturanların sözü, bu projede root yetkisi taşır.
 
-| Baba | Racon (Temel Doktrin) | Makam/Dosya |
+| Baba | Aksiyom (Core Doctrine) | Makam/Dosya |
 | :--- | :--- | :--- |
 | **Sigmund Freud** | "Bilinçdışı her zaman kazanır." | [Psikanaliz](06_Psikoloji_Ekolleri/Sigmund_Freud.md) |
 | **Carl Jung** | "Kendi karanlığına bakmayan, ışığı göremez." | [Analitik Psikoloji](06_Psikoloji_Ekolleri/Carl_Jung.md) |
 | **Ebû Zeyd el-Belhî** | "Ruh sağlığı, beden sağlığı kadar kritiktir." | [Mesalihü’l-Ebdan](08_Islam_Psikolojisi/Belhi_Logic.md) |
 | **İmam Gazali** | "Nefsini bilen, Rabbini bilir." | [İhyâu Ulûmiddîn](08_Islam_Psikolojisi/Gazali_Logic.md) |
 | **Viktor Frankl** | "Anlamı olmayan hayat, boş bir mermidir." | [Logoterapi](06_Psikoloji_Ekolleri/Viktor_Frankl.md) |
+| **Abraham Maslow** | "İnsan ne olabiliyorsa, o olmalıdır." | [Hümanizm](06_Psikoloji_Ekolleri/Abraham_Maslow.md) |
 | **İbn Sina** | "Ruh, bedenin komutanıdır." | [Eş-Şifa / Psikoloji](08_Islam_Psikolojisi/Ibn_Sina.md) |
 
 ---
@@ -145,6 +146,8 @@ Bu projeye katkıda bulunmak isteyen "Analistler" için kurallarımız:
 ## 🗺️ Gelecek Araştırma Odakları (Roadmap)
 
 - [ ] **Modern Terapiler:** Şema Terapi, Diyalektik Davranış Terapisi ve ACT modülleri.
+- [ ] **İlmü'n-Nefs & Modern Sentez:** Kadim bilginin modern nörobilimle (Kernel logic) entegrasyonu.
+- [x] **Humanistik Ekol:** Maslow ve Kendini Gerçekleştirme (Optimization) modülü tamamlandı.
 - [ ] **Psikometri:** Ölçme ve değerlendirme araçlarının kuramsal temelleri.
 - [ ] **Kültürel Psikoloji (Local Logic):** Toplumsal yapının yerel etkileri.
 

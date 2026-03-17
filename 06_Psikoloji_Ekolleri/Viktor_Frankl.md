@@ -25,8 +25,8 @@ Anlamdan yoksun bir yaşam, bireyi 'varoluşsal boşluğa' ve bunun sonucunda de
 
 ---
 
-## ⚓ Baba Raconu
-"Anlamı olmayan adamın davası da olmaz. Hayat sana ne verirse versin, senin ona ne cevap verdiğin raconu belirler. Dik dur, anlamını bul."
+## ⚓ Baba Aksiyomu
+"Anlamı olmayan adamın davası da olmaz. Hayat sana ne verirse versin, senin ona ne cevap verdiğin protokolü belirler. Dik dur, anlamını bul."
 
 ---
 

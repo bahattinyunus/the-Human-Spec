@@ -46,8 +46,8 @@ Ego, çatışma ve anksiyete (kaygı) durumlarında ruhsal dengeyi korumak için
 
 ---
 
-## 🎩 Baba Raconu
-"Bilinçdışı her zaman kazanır. Sen istediğin kadar masaya yumruğunu vur, id alttan sırıtır. Bu işin raconu, o sırıtan yüzle yüzleşmektir."
+## 🎩 Baba Aksiyomu
+"Bilinçdışı her zaman kazanır. Sen istediğin kadar masaya yumruğunu vur, id alttan sırıtır. Bu işin protokolü, o sırıtan yüzle yüzleşmektir."
 
 ---
 
