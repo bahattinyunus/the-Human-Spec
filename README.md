@@ -1,18 +1,20 @@
 ![The-Human-Spec Banner](banner.png)
 
-# The-Human-Spec: Psikoloji Bilim dökümantasyonu 🧠☤
+# The-Human-Spec: İlmü'n-Nefs & Psikoloji Bilim dökümantasyonu 🧠☤🌙
 
-> **Statü:** Kapsamlı Araştırma ve Arşiv Projesi
-> **Kapsam:** Teorik, Klinik ve Karşılaştırmalı Psikoloji
-> **Motto:** "Zihni Anlamak, İnsanı Kavramaktır."
+> **Statü:** Kapsamlı Araştırma ve Çift Çekirdekli (Dual-Core) Arşiv Projesi
+> **Kapsam:** İslam Psikolojisi, Teorik, Klinik ve Karşılaştırmalı Psikoloji
+> **Motto:** "Zihni Anlamak, Nefsi Tanımak, İnsanı Kavramaktır."
 
 ---
 
 ## 📌 Vizyon ve Akademik Amaç
 
-**The-Human-Spec**, insan doğasını, davranışlarını ve zihinsel süreçlerini bilimsel bir derinlikle ele alan kolektif bir psikoloji külliyatıdır. Projemiz, psikoloji biliminin soyut kuramlarını, ampirik araştırmalarını ve karmaşık klinik dinamiklerini, modern bir dökümantasyon yapısıyla birleştirerek erişilebilir ve yapılandırılmış bir bilgi kaynağı sunmayı hedefler.
+**The-Human-Spec**, insan doğasını hem ampirik bilimsel verilerle hem de kadim İslam psikolojisi (**İlmü'n-Nefs**) prensipleriyle ele alan kolektif bir külliyattır. Projemiz, Batılı psikoloji akımlarının teknik deşifre yeteneğini, İslam psikolojisinin ahlak ve mana zeminiyle birleştirir.
 
-Burada insan, biyopsikososyal bir bütün olarak ele alınır; biyolojik temellerinden varol---
+Burada insan, sadece biyopsikososyal bir makine değil, aynı zamanda metafiziksel bir öze sahip "Zübbe-i Âlem" (evrenin özü) olarak ele alınır.
+
+---
 
 ## 🔬 Bilimsel Metodoloji & Analiz Protokolleri
 
@@ -65,15 +67,20 @@ Psikoloji biliminin mimarları olan "Babalar", insan ruhunun derinliklerinde ken
 | :--- | :--- | :--- |
 | **Sigmund Freud** | "Bilinçdışı her zaman kazanır." | [Psikanaliz](06_Psikoloji_Ekolleri/Sigmund_Freud.md) |
 | **Carl Jung** | "Kendi karanlığına bakmayan, ışığı göremez." | [Analitik Psikoloji](06_Psikoloji_Ekolleri/Carl_Jung.md) |
+| **Ebû Zeyd el-Belhî** | "Ruh sağlığı, beden sağlığı kadar kritiktir." | [Mesalihü’l-Ebdan](08_Islam_Psikolojisi/Belhi_Logic.md) |
+| **İmam Gazali** | "Nefsini bilen, Rabbini bilir." | [İhyâu Ulûmiddîn](08_Islam_Psikolojisi/Gazali_Logic.md) |
 | **Viktor Frankl** | "Anlamı olmayan hayat, boş bir mermidir." | [Logoterapi](06_Psikoloji_Ekolleri/Viktor_Frankl.md) |
-| **Alfred Adler** | "Yükseklik korkusu olan, aşağılık kompleksini yenemez." | [Bireysel Psikoloji](06_Psikoloji_Ekolleri/Alfred_Adler.md) |
-| **Abraham Maslow** | "Kendini gerçekleştirmeyen adam, yarımdır." | [Hümanist Yaklaşım](06_Psikoloji_Ekolleri/Abraham_Maslow.md) |
+| **İbn Sina** | "Ruh, bedenin komutanıdır." | [Eş-Şifa / Psikoloji](08_Islam_Psikolojisi/Ibn_Sina.md) |
 
 ---
 
 ## 🏗️ Araştırma Sahaları ve Yapısal Çerçeve
 
-Dökümantasyonumuz 7 ana çalışma alanında (Layer) yapılandırılmıştır:
+Dökümantasyonumuz 8 ana çalışma alanında (Layer) yapılandırılmıştır:
+
+### 🌙 0. [İslam Psikolojisi (İlmü'n-Nefs)](08_Islam_Psikolojisi/)
+*   **Focus:** Nefis mertebeleri, kalp huzuru ve ruhsal denge.
+*   **Spec:** "Nefsini terbiye etmeyen, zihninin efendisi olamaz. Kalp, sistemin ana işlemcisidir."
 
 ### 🧬 1. [Biyopsikoloji](01_Biyopsikoloji/)
 *   **Focus:** Davranışın biyolojik temelleri, nöral ağlar ve hormonlar.

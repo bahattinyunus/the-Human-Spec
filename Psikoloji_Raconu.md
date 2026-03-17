@@ -13,7 +13,8 @@ Psikoloji raconunda belli başlı kurallar vardır. Bu kurallar çiğnendiğinde
 1.  **Sır Küpü Olmak (Data Encryption):** Terapist, danışanının verisini uçtan uca şifreler ve mezara götürür. Racon, güven üzerine kuruludur. Güvenin bir kez sarsıldığı yerde ne şifa kalır ne de bağlantı.
 2.  **Gölgeyle Yüzleşmek (Kernel Debugging):** Kendi karanlığına bakmayan adam, başkasının sisteminde hata ayıklayamaz (debug). Önce kendi komplekslerini çözeceksin ki, başkasının zihninde admin yetkisi kurabilesin.
 3.  **Anlam Davası (Core Mission):** Hayatın bir anlamı yoksa, o hayat sadece bir idle process'tir. Raconun gereği, her insanın kendi anlam davasını gütmesidir.
-4.  **Hakikatten Sapmamak (System Integrity):** Gördüğünü değil, olanı anlatacaksın. İnsan ruhu şaka kaldırmaz; yanlış teşhis sistem çökmesine (crash) neden olur.
+4.  **İstikamet ve Edep (System Calibration):** Sistemi sadece çalıştırmak yetmez, onu doğru bir rotada (Sırat-ı Müstakim) tutmak gerekir. Edep, sistemin en yüksek seviyeli protokolüdür; o yoksa, diğer tüm yetkiler geçersizdir.
+5.  **Hakikatten Sapmamak (System Integrity):** Gördüğünü değil, olanı anlatacaksın. İnsan ruhu şaka kaldırmaz; yanlış teşhis sistem çökmesine (crash) neden olur.
 
 ---
 

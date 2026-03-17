@@ -6,16 +6,34 @@ const currentLayerDisplay = document.getElementById('current-layer');
 const docContainer = document.getElementById('doc-container');
 
 const bootMessages = [
-    "INITIALIZING CORE KERNEL...",
+    "INITIALIZING SOUL KERNEL...",
+    "HANDSHAKE WITH FITRA PROTOCOLS...",
     "LOADING NEURONAL DATABASE...",
-    "HANDSHAKE WITH AMYGDALA PROTOCOLS...",
-    "SYNAPSE COHERENCE CHECK: 98.4%",
+    "SYNAPSE COHERENCE CHECK: 99.9%",
     "BYPASSING COGNITIVE FILTERS...",
-    "SUCCESS. ACCESS GRANTED TO HOMO SAPIENS v2026.03",
+    "SUCCESS. ACCESS GRANTED TO THE-HUMAN-SPEC v2.0 (Dual-Core)",
     "STARTING SPECIFICATION VIEWER..."
 ];
 
 const layerData = {
+    "08_Islam_Psikolojisi": {
+        title: "00 Soul Kernel: İslam Psikolojisi",
+        subTopics: [
+            { id: "Spiritual_Hardware", title: "Batıni Donanım", file: "08_Islam_Psikolojisi/Spiritual_Hardware.md" },
+            { id: "Nafs_Levels", title: "Nefis Mertebeleri", file: "08_Islam_Psikolojisi/Nafs_Levels.md" },
+            { id: "Gazali_Logic", title: "Gazali Algoritmaları", file: "08_Islam_Psikolojisi/Gazali_Logic.md" }
+        ],
+        content: `
+            <div class="spec-card">
+                <h2>Ruhsal Çekirdek Analizi</h2>
+                <p>Nefis mertebeleri ve kalp merkezi üzerine kurulu metafiziksel işletim sistemi.</p>
+                <div class="stat-grid">
+                    <div class="stat-item"><span class="label">Fitra:</span> Active</div>
+                    <div class="stat-item"><span class="label">Sync:</span> Vertical</div>
+                </div>
+            </div>
+        `
+    },
     "01_Biyopsikoloji": {
         title: "01 Hardware Layer: Biyopsikoloji",
         subTopics: [
@@ -132,7 +150,7 @@ async function runBootSequence() {
         setTimeout(() => {
             bootScreen.classList.add('hidden');
             app.classList.remove('hidden');
-            selectLayer("01_Biyopsikoloji"); // Default layer
+            selectLayer("08_Islam_Psikolojisi"); // Default layer
         }, 1000);
     }, 500);
 }
