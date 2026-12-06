@@ -163,3 +163,7 @@ Bu projeye katkıda bulunmak isteyen "Analistler" için kurallarımız:
 ---
 
 **"Zihnin derinliklerine yolculuk, kendine giden en kısa yoldur."**
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
